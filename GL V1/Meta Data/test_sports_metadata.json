@@ -1,0 +1,457 @@
+{
+  "test.sports.atheletcs": {
+    "row_count": 50,
+    "sample_data": [
+      {
+        "athlete_id": "ATH001",
+        "name": "Virat Kohli",
+        "nationality": "Indian",
+        "date_of_birth": "1988-11-05",
+        "primary_sport_role": "Batsman"
+      },
+      {
+        "athlete_id": "ATH002",
+        "name": "Ben Stokes",
+        "nationality": "British",
+        "date_of_birth": "1991-06-04",
+        "primary_sport_role": "All-rounder"
+      },
+      {
+        "athlete_id": "ATH003",
+        "name": "Rashid Khan",
+        "nationality": "Afghan",
+        "date_of_birth": "1998-09-20",
+        "primary_sport_role": "Bowler"
+      }
+    ],
+    "columns": [
+      {
+        "column": "athlete_id",
+        "type": "STRING",
+        "description": "Unique identifier for each athlete record",
+        "role": "primary_key",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 50
+        }
+      },
+      {
+        "column": "name",
+        "type": "STRING",
+        "description": "Full name of the athlete, including first and last names.",
+        "role": "high_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 50
+        }
+      },
+      {
+        "column": "nationality",
+        "type": "STRING",
+        "description": "Country of origin or citizenship of the athlete.",
+        "role": "low_cardinality_dimension",
+        "role_source": "llm",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 10
+        }
+      },
+      {
+        "column": "date_of_birth",
+        "type": "DATE",
+        "description": "Birth date of the athlete used for demographic analysis and profiling.",
+        "role": "high_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 50
+        }
+      },
+      {
+        "column": "primary_sport_role",
+        "type": "STRING",
+        "description": "Main sport role or position played by the athlete.",
+        "role": "low_cardinality_dimension",
+        "role_source": "llm",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 4
+        }
+      }
+    ]
+  },
+  "test.sports.contracts": {
+    "row_count": 50,
+    "sample_data": [
+      {
+        "contract_id": "CON001",
+        "athlete_id": "ATH001",
+        "team_id": "TM101",
+        "contract_value_usd": 2100000,
+        "expiry_year": 2027
+      },
+      {
+        "contract_id": "CON002",
+        "athlete_id": "ATH002",
+        "team_id": "TM103",
+        "contract_value_usd": 1650000,
+        "expiry_year": 2026
+      },
+      {
+        "contract_id": "CON003",
+        "athlete_id": "ATH003",
+        "team_id": "TM105",
+        "contract_value_usd": 1800000,
+        "expiry_year": 2028
+      }
+    ],
+    "columns": [
+      {
+        "column": "contract_id",
+        "type": "STRING",
+        "description": "Unique identifier for each contract record",
+        "role": "primary_key",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 50
+        }
+      },
+      {
+        "column": "athlete_id",
+        "type": "STRING",
+        "description": "Unique identifier for each athlete record",
+        "role": "primary_key",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 50
+        }
+      },
+      {
+        "column": "team_id",
+        "type": "STRING",
+        "description": "Unique identifier for each team record",
+        "role": "foreign_key",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 16
+        }
+      },
+      {
+        "column": "contract_value_usd",
+        "type": "LONG",
+        "description": "Total monetary value of the contract in US dollars",
+        "role": "measure",
+        "role_source": "llm",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 35
+        }
+      },
+      {
+        "column": "expiry_year",
+        "type": "LONG",
+        "description": "Four-digit year when the contract expires or becomes invalid.",
+        "role": "low_cardinality_dimension",
+        "role_source": "llm",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 3
+        }
+      }
+    ]
+  },
+  "test.sports.matches": {
+    "row_count": 50,
+    "sample_data": [
+      {
+        "match_id": "MAT001",
+        "home_team_id": "TM101",
+        "away_team_id": "TM102",
+        "match_date": "2026-03-27",
+        "venue": "Mumbai"
+      },
+      {
+        "match_id": "MAT002",
+        "home_team_id": "TM111",
+        "away_team_id": "TM112",
+        "match_date": "2026-03-28",
+        "venue": "Ahmedabad"
+      },
+      {
+        "match_id": "MAT003",
+        "home_team_id": "TM105",
+        "away_team_id": "TM114",
+        "match_date": "2026-03-29",
+        "venue": "Kolkata"
+      }
+    ],
+    "columns": [
+      {
+        "column": "match_id",
+        "type": "STRING",
+        "description": "Unique identifier for each match record",
+        "role": "primary_key",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 50
+        }
+      },
+      {
+        "column": "home_team_id",
+        "type": "STRING",
+        "description": "Unique identifier for each home_team record",
+        "role": "low_cardinality_dimension",
+        "role_source": "llm",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 9
+        }
+      },
+      {
+        "column": "away_team_id",
+        "type": "STRING",
+        "description": "Unique identifier for each away_team record",
+        "role": "low_cardinality_dimension",
+        "role_source": "llm",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 9
+        }
+      },
+      {
+        "column": "match_date",
+        "type": "DATE",
+        "description": "Date when match occurred",
+        "role": "high_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 50
+        }
+      },
+      {
+        "column": "venue",
+        "type": "STRING",
+        "description": "Location where the match or event takes place.",
+        "role": "low_cardinality_dimension",
+        "role_source": "llm",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 9
+        }
+      }
+    ]
+  },
+  "test.sports.performance_metrics": {
+    "row_count": 50,
+    "sample_data": [
+      {
+        "metric_id": "PERF001",
+        "match_id": "MAT001",
+        "athlete_id": "ATH001",
+        "runs_scored": 75,
+        "wickets_taken": 0,
+        "balls_faced": 50
+      },
+      {
+        "metric_id": "PERF002",
+        "match_id": "MAT001",
+        "athlete_id": "ATH009",
+        "runs_scored": 0,
+        "wickets_taken": 3,
+        "balls_faced": 24
+      },
+      {
+        "metric_id": "PERF003",
+        "match_id": "MAT001",
+        "athlete_id": "ATH034",
+        "runs_scored": 20,
+        "wickets_taken": 1,
+        "balls_faced": 15
+      }
+    ],
+    "columns": [
+      {
+        "column": "metric_id",
+        "type": "STRING",
+        "description": "Unique identifier for each metric record",
+        "role": "primary_key",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 50
+        }
+      },
+      {
+        "column": "match_id",
+        "type": "STRING",
+        "description": "Unique identifier for each match record",
+        "role": "foreign_key",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 25
+        }
+      },
+      {
+        "column": "athlete_id",
+        "type": "STRING",
+        "description": "Unique identifier for each athlete record",
+        "role": "primary_key",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 49
+        }
+      },
+      {
+        "column": "runs_scored",
+        "type": "LONG",
+        "description": "Total number of runs scored by a player or team.",
+        "role": "measure",
+        "role_source": "llm",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 37
+        }
+      },
+      {
+        "column": "wickets_taken",
+        "type": "LONG",
+        "description": "Total number of wickets taken by a player or team.",
+        "role": "measure",
+        "role_source": "llm",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 5
+        }
+      },
+      {
+        "column": "balls_faced",
+        "type": "LONG",
+        "description": "Total number of balls faced by a batsman in an innings.",
+        "role": "measure",
+        "role_source": "llm",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 21
+        }
+      }
+    ]
+  },
+  "test.sports.teams": {
+    "row_count": 50,
+    "sample_data": [
+      {
+        "team_id": "TM101",
+        "team_name": "Mumbai Titans",
+        "home_city": "Mumbai",
+        "stadium_name": "Wankhede Stadium",
+        "head_coach": "Mahela Jayawardene"
+      },
+      {
+        "team_id": "TM102",
+        "team_name": "Chennai Kings",
+        "home_city": "Chennai",
+        "stadium_name": "MA Chidambaram Stadium",
+        "head_coach": "Stephen Fleming"
+      },
+      {
+        "team_id": "TM103",
+        "team_name": "London Lions",
+        "home_city": "London",
+        "stadium_name": "Lord's",
+        "head_coach": "Brendon McCullum"
+      }
+    ],
+    "columns": [
+      {
+        "column": "team_id",
+        "type": "STRING",
+        "description": "Unique identifier for each team record",
+        "role": "primary_key",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 50
+        }
+      },
+      {
+        "column": "team_name",
+        "type": "STRING",
+        "description": "Name of the team or department within the organization.",
+        "role": "high_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 50
+        }
+      },
+      {
+        "column": "home_city",
+        "type": "STRING",
+        "description": "City where the team is primarily based or registered.",
+        "role": "high_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 48
+        }
+      },
+      {
+        "column": "stadium_name",
+        "type": "STRING",
+        "description": "Name of the stadium where the team plays its home games",
+        "role": "high_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 49
+        }
+      },
+      {
+        "column": "head_coach",
+        "type": "STRING",
+        "description": "Name of the team's primary coach or manager responsible for team decisions.",
+        "role": "low_cardinality_dimension",
+        "role_source": "llm",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 43
+        }
+      }
+    ]
+  }
+}

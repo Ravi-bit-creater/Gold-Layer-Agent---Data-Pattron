@@ -1,0 +1,36 @@
+{
+  "fact_tables": [
+    "fact_performance_metrics"
+  ],
+  "dimension_tables": [
+    "dim_atheletcs",
+    "dim_teams",
+    "dim_contracts",
+    "dim_matches"
+  ],
+  "measures": {},
+  "primary_keys": {
+    "dim_atheletcs": [
+      "athlete_id"
+    ],
+    "dim_teams": [
+      "team_id"
+    ],
+    "fact_performance_metrics": [
+      "metric_id"
+    ],
+    "dim_contracts": [
+      "contract_id"
+    ],
+    "dim_matches": [
+      "match_id"
+    ]
+  },
+  "foreign_keys": {
+    "fact_performance_metrics": [
+      "match_id",
+      "athlete_id"
+    ]
+  },
+  "joins": []
+}

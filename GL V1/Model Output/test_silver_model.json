@@ -1,0 +1,46 @@
+{
+  "fact_tables": [
+    "fact_sales"
+  ],
+  "dimension_tables": [
+    "dim_product",
+    "dim_warehouse",
+    "dim_customer"
+  ],
+  "measures": {
+    "fact_sales": [
+      "quantity",
+      "unit_price",
+      "discount",
+      "tax",
+      "total_amount"
+    ]
+  },
+  "primary_keys": {
+    "fact_sales": [
+      "order_id"
+    ]
+  },
+  "foreign_keys": {
+    "fact_sales": [
+      "customer_id",
+      "product_id",
+      "warehouse_id",
+      "sales_rep"
+    ]
+  },
+  "joins": [
+    {
+      "left": "fact_sales.customer_id",
+      "right": "dim_customer.customer_id"
+    },
+    {
+      "left": "fact_sales.product_id",
+      "right": "dim_product.product_id"
+    },
+    {
+      "left": "fact_sales.warehouse_id",
+      "right": "dim_warehouse.warehouse_id"
+    }
+  ]
+}

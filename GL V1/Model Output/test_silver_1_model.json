@@ -1,0 +1,58 @@
+{
+  "fact_tables": [
+    "fact_silver_orders"
+  ],
+  "dimension_tables": [
+    "dim_silver_customer",
+    "dim_silver_shipments",
+    "dim_silver_products",
+    "dim_silver_payments"
+  ],
+  "measures": {
+    "fact_silver_orders": [
+      "total_amount"
+    ]
+  },
+  "primary_keys": {
+    "dim_silver_customer": [
+      "customer_id"
+    ],
+    "fact_silver_orders": [
+      "order_id"
+    ],
+    "dim_silver_payments": [
+      "payment_id"
+    ],
+    "dim_silver_products": [
+      "product_id"
+    ],
+    "dim_silver_shipments": [
+      "shipment_id"
+    ]
+  },
+  "foreign_keys": {
+    "fact_silver_orders": [
+      "customer_id"
+    ],
+    "dim_silver_payments": [
+      "order_id"
+    ],
+    "dim_silver_shipments": [
+      "order_id"
+    ]
+  },
+  "joins": [
+    {
+      "left": "fact_silver_orders.order_id",
+      "right": "dim_silver_payments.order_id"
+    },
+    {
+      "left": "fact_silver_orders.order_id",
+      "right": "dim_silver_shipments.order_id"
+    },
+    {
+      "left": "fact_silver_orders.customer_id",
+      "right": "dim_silver_customer.customer_id"
+    }
+  ]
+}
