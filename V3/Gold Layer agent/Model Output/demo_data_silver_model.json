@@ -1,0 +1,31 @@
+{
+  "fact_tables": [
+    "demo_data.silver.fact_order_synthetic_1"
+  ],
+  "dimension_tables": [
+    "demo_data.silver.customer_synthtic_2",
+    "demo_data.silver.distributor_synthetic_1",
+    "demo_data.silver.patterson_manager_synthetic_1",
+    "demo_data.silver.phibro_rep_synthetic_1"
+  ],
+  "measures": {
+    "demo_data.silver.fact_order_synthetic_1": [
+      "qty_sold",
+      "sales"
+    ]
+  },
+  "joins": [
+    {
+      "left": "demo_data.silver.customer_synthtic_2.customer_id",
+      "right": "demo_data.silver.fact_order_synthetic_1.customer_id"
+    },
+    {
+      "left": "demo_data.silver.customer_synthtic_2.territory_manager_id",
+      "right": "demo_data.silver.distributor_synthetic_1.territory_manager_id"
+    },
+    {
+      "left": "demo_data.silver.distributor_synthetic_1.territory_manager_id",
+      "right": "demo_data.silver.patterson_manager_synthetic_1.territory_manager_id"
+    }
+  ]
+}

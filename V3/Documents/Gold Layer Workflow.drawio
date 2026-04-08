@@ -1,0 +1,121 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="MH6qHTzxWUKsWnS8P9Q4">
+    <mxGraphModel dx="968" dy="529" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="LhxiKmEyAvbXK4G7K7gs-43" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;gradientColor=#b3b3b3;" value="" vertex="1">
+          <mxGeometry height="520" width="740" x="40" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="LhxiKmEyAvbXK4G7K7gs-42" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="" vertex="1">
+          <mxGeometry height="450" width="390" x="360" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="LhxiKmEyAvbXK4G7K7gs-41" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="" vertex="1">
+          <mxGeometry height="340" width="200" x="90" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="LhxiKmEyAvbXK4G7K7gs-3" edge="1" parent="1" source="LhxiKmEyAvbXK4G7K7gs-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="LhxiKmEyAvbXK4G7K7gs-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LhxiKmEyAvbXK4G7K7gs-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Connection Establishment" vertex="1">
+          <mxGeometry height="60" width="120" x="130" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="LhxiKmEyAvbXK4G7K7gs-5" edge="1" parent="1" source="LhxiKmEyAvbXK4G7K7gs-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="LhxiKmEyAvbXK4G7K7gs-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LhxiKmEyAvbXK4G7K7gs-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Validate Connection" vertex="1">
+          <mxGeometry height="60" width="120" x="130" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="LhxiKmEyAvbXK4G7K7gs-7" edge="1" parent="1" source="LhxiKmEyAvbXK4G7K7gs-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="LhxiKmEyAvbXK4G7K7gs-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LhxiKmEyAvbXK4G7K7gs-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Fetch Catalog &amp;amp; Schema" vertex="1">
+          <mxGeometry height="60" width="120" x="130" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="LhxiKmEyAvbXK4G7K7gs-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Extract Metadata" vertex="1">
+          <mxGeometry height="60" width="120" x="130" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="LhxiKmEyAvbXK4G7K7gs-13" edge="1" parent="1" source="LhxiKmEyAvbXK4G7K7gs-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="LhxiKmEyAvbXK4G7K7gs-12" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LhxiKmEyAvbXK4G7K7gs-39" connectable="0" parent="LhxiKmEyAvbXK4G7K7gs-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="User can upload the KPI&#39;s using&amp;nbsp;&lt;div&gt;CSV, PDF, Excel, Word, Txt&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.4667" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LhxiKmEyAvbXK4G7K7gs-31" edge="1" parent="1" source="LhxiKmEyAvbXK4G7K7gs-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="LhxiKmEyAvbXK4G7K7gs-30" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LhxiKmEyAvbXK4G7K7gs-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="User define KPI&amp;nbsp;&lt;div&gt;(Using NLP)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="400" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="LhxiKmEyAvbXK4G7K7gs-15" edge="1" parent="1" source="LhxiKmEyAvbXK4G7K7gs-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="LhxiKmEyAvbXK4G7K7gs-14" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LhxiKmEyAvbXK4G7K7gs-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="System fetch related tables based on the KPI" vertex="1">
+          <mxGeometry height="60" width="120" x="400" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="LhxiKmEyAvbXK4G7K7gs-17" edge="1" parent="1" source="LhxiKmEyAvbXK4G7K7gs-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="LhxiKmEyAvbXK4G7K7gs-16" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LhxiKmEyAvbXK4G7K7gs-19" connectable="0" parent="LhxiKmEyAvbXK4G7K7gs-17" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Approved" vertex="1">
+          <mxGeometry relative="1" x="-0.1111" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LhxiKmEyAvbXK4G7K7gs-21" edge="1" parent="1" source="LhxiKmEyAvbXK4G7K7gs-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="LhxiKmEyAvbXK4G7K7gs-20" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LhxiKmEyAvbXK4G7K7gs-23" connectable="0" parent="LhxiKmEyAvbXK4G7K7gs-21" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Rejected" vertex="1">
+          <mxGeometry relative="1" x="-0.1917" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LhxiKmEyAvbXK4G7K7gs-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="User approval for further process" vertex="1">
+          <mxGeometry height="60" width="120" x="400" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="LhxiKmEyAvbXK4G7K7gs-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Create a aggregate table in the new schema (Gold)" vertex="1">
+          <mxGeometry height="60" width="120" x="400" y="435" as="geometry" />
+        </mxCell>
+        <mxCell id="LhxiKmEyAvbXK4G7K7gs-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Show other possible tables if not request approval for same table" vertex="1">
+          <mxGeometry height="60" width="120" x="600" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="LhxiKmEyAvbXK4G7K7gs-25" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="660" y="465" as="sourcePoint" />
+            <mxPoint x="660" y="390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LhxiKmEyAvbXK4G7K7gs-26" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="LhxiKmEyAvbXK4G7K7gs-16" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="660" y="465" as="sourcePoint" />
+            <mxPoint x="710" y="415" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LhxiKmEyAvbXK4G7K7gs-29" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;width=12;endSize=7.82;strokeColor=#000000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="301" y="255.75" as="sourcePoint" />
+            <mxPoint x="351" y="256.7704081632653" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LhxiKmEyAvbXK4G7K7gs-30" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Auto suggest KPI&#39;s" vertex="1">
+          <mxGeometry height="60" width="120" x="590" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="LhxiKmEyAvbXK4G7K7gs-34" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;&lt;b style=&quot;&quot;&gt;GOLD LAYER WORK FLOW&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="360" x="220" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="LhxiKmEyAvbXK4G7K7gs-36" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="650" y="210" as="sourcePoint" />
+            <mxPoint x="460" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LhxiKmEyAvbXK4G7K7gs-40" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="650" y="210" as="sourcePoint" />
+            <mxPoint x="649.5" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

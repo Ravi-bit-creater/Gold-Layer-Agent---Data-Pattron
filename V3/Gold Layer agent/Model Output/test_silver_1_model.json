@@ -1,0 +1,18 @@
+{
+  "fact_tables": [
+    "test.silver_1.silver_orders"
+  ],
+  "dimension_tables": [
+    "test.silver_1.silver_shipments",
+    "test.silver_1.silver_customer",
+    "test.silver_1.silver_products",
+    "test.silver_1.silver_payments"
+  ],
+  "relationships": [
+    {
+      "fact_table": "test.silver_1.silver_orders",
+      "dimension_table": "test.silver_1.silver_customer",
+      "join_key": "customer_id"
+    }
+  ]
+}

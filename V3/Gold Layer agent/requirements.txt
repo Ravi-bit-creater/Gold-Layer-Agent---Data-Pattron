@@ -1,0 +1,4 @@
+databricks-sql-connector
+pandas
+openai
+python-dotenv 

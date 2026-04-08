@@ -1,0 +1,582 @@
+{
+  "demo_data.silver.customer_synthtic_2": {
+    "row_count": 1500,
+    "sample_data": [
+      {
+        "customer_id": 1,
+        "customer_name": "James Animal Care",
+        "phone_number": "(302) 635-0860",
+        "group": "Independent",
+        "territory_manager_id": 122039,
+        "status": "Converted",
+        "territory": "WB"
+      },
+      {
+        "customer_id": 2,
+        "customer_name": "Charles Pet Care Facility",
+        "phone_number": "(470) 306-5191",
+        "group": "Unity Pet Health Services",
+        "territory_manager_id": 122040,
+        "status": "Converted",
+        "territory": "WB"
+      },
+      {
+        "customer_id": 3,
+        "customer_name": "Nathan Pet Therapy",
+        "phone_number": "(900) 220-5734",
+        "group": "Independent",
+        "territory_manager_id": 122047,
+        "status": "Lost",
+        "territory": "WB"
+      },
+      {
+        "customer_id": 4,
+        "customer_name": "Fred Animal Hospital",
+        "phone_number": "(321) 666-4426",
+        "group": "Summit Veterinary Health LLC",
+        "territory_manager_id": 122050,
+        "status": "Repurchase",
+        "territory": "WD"
+      },
+      {
+        "customer_id": 5,
+        "customer_name": "Robert Veterinary Wellness Center",
+        "phone_number": "(658) 287-8322",
+        "group": "Independent",
+        "territory_manager_id": 122052,
+        "status": "Trial",
+        "territory": "WB"
+      }
+    ],
+    "columns": [
+      {
+        "column": "customer_id",
+        "type": "LONG",
+        "description": "Unique identifier for each customer record",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 1500
+        }
+      },
+      {
+        "column": "customer_name",
+        "type": "STRING",
+        "description": "Full name of the customer as recorded in the system.",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 1363
+        }
+      },
+      {
+        "column": "phone_number",
+        "type": "STRING",
+        "description": "Customer's primary contact phone number in standard format.",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 1500
+        }
+      },
+      {
+        "column": "group",
+        "type": "STRING",
+        "description": "Customer segment or category for analysis and marketing purposes.",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 16
+        }
+      },
+      {
+        "column": "territory_manager_id",
+        "type": "LONG",
+        "description": "Unique identifier for each territory_manager record",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 136
+        }
+      },
+      {
+        "column": "status",
+        "type": "STRING",
+        "description": "Current state of the customer's record, such as active or inactive.",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 4
+        }
+      },
+      {
+        "column": "territory",
+        "type": "STRING",
+        "description": "Geographic region assigned to customer for sales and marketing purposes.",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 8
+        }
+      }
+    ]
+  },
+  "demo_data.silver.distributor_synthetic_1": {
+    "row_count": 136,
+    "sample_data": [
+      {
+        "distributor_key": 1,
+        "distributor_source_id": "DISTRIBUTOR",
+        "territory_manager_id": 122039,
+        "territory_manager_name": "Michael Johnson",
+        "branch": "CENTRAL ATLANTIC ",
+        "region": "NORTH REGION"
+      },
+      {
+        "distributor_key": 2,
+        "distributor_source_id": "DISTRIBUTOR",
+        "territory_manager_id": 122040,
+        "territory_manager_name": "Christopher Smith",
+        "branch": "CENTRAL ATLANTIC ",
+        "region": "NORTH REGION"
+      },
+      {
+        "distributor_key": 3,
+        "distributor_source_id": "DISTRIBUTOR",
+        "territory_manager_id": 122047,
+        "territory_manager_name": "David Brown",
+        "branch": "CENTRAL ATLANTIC ",
+        "region": "NORTH REGION"
+      },
+      {
+        "distributor_key": 4,
+        "distributor_source_id": "DISTRIBUTOR",
+        "territory_manager_id": 122050,
+        "territory_manager_name": "James Miller",
+        "branch": "CENTRAL ATLANTIC ",
+        "region": "NORTH REGION"
+      },
+      {
+        "distributor_key": 5,
+        "distributor_source_id": "DISTRIBUTOR",
+        "territory_manager_id": 122052,
+        "territory_manager_name": "John Davis",
+        "branch": "CENTRAL ATLANTIC ",
+        "region": "NORTH REGION"
+      }
+    ],
+    "columns": [
+      {
+        "column": "distributor_key",
+        "type": "LONG",
+        "description": "Unique identifier for a distributor in the system.",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 136
+        }
+      },
+      {
+        "column": "distributor_source_id",
+        "type": "STRING",
+        "description": "Unique identifier for each distributor_source record",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 1
+        }
+      },
+      {
+        "column": "territory_manager_id",
+        "type": "LONG",
+        "description": "Unique identifier for each territory_manager record",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 136
+        }
+      },
+      {
+        "column": "territory_manager_name",
+        "type": "STRING",
+        "description": "Name of manager responsible for a specific sales territory.",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 136
+        }
+      },
+      {
+        "column": "branch",
+        "type": "STRING",
+        "description": "Identifier of distributor branch or location where product is sold",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 14
+        }
+      },
+      {
+        "column": "region",
+        "type": "STRING",
+        "description": "Geographic region where distributor operates or is located.",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 3
+        }
+      }
+    ]
+  },
+  "demo_data.silver.fact_order_synthetic_1": {
+    "row_count": 25000,
+    "sample_data": [
+      {
+        "customer_id": 294,
+        "order_date": "2023-01-01",
+        "material_number": "10000060",
+        "qty_sold": 8,
+        "source_id": "DISTRIBUTOR",
+        "order_number": 8054810061,
+        "invoice_number": 8054810061,
+        "sales": 512,
+        "master_key": "8054810061_8054810061_10000060",
+        "insert_date": "2023-01-01",
+        "last_update_date": "2023-01-01"
+      },
+      {
+        "customer_id": 591,
+        "order_date": "2023-01-01",
+        "material_number": "ABC01260AB",
+        "qty_sold": 4,
+        "source_id": "ONLINE",
+        "order_number": 9333179285,
+        "invoice_number": 9333179285,
+        "sales": 232,
+        "master_key": "9333179285_9333179285_ABC01260AB",
+        "insert_date": "2023-01-01",
+        "last_update_date": "2023-01-01"
+      },
+      {
+        "customer_id": 376,
+        "order_date": "2023-01-01",
+        "material_number": "10000060",
+        "qty_sold": 6,
+        "source_id": "DISTRIBUTOR",
+        "order_number": 7295134086,
+        "invoice_number": 7295134086,
+        "sales": 384,
+        "master_key": "7295134086_7295134086_10000060",
+        "insert_date": "2023-01-01",
+        "last_update_date": "2023-01-01"
+      },
+      {
+        "customer_id": 862,
+        "order_date": "2023-01-01",
+        "material_number": "ABC01260AB",
+        "qty_sold": 3,
+        "source_id": "ONLINE",
+        "order_number": 4793992094,
+        "invoice_number": 4793992094,
+        "sales": 174,
+        "master_key": "4793992094_4793992094_ABC01260AB",
+        "insert_date": "2023-01-01",
+        "last_update_date": "2023-01-01"
+      },
+      {
+        "customer_id": 1079,
+        "order_date": "2023-01-01",
+        "material_number": "10000030",
+        "qty_sold": 3,
+        "source_id": "DISTRIBUTOR",
+        "order_number": 4164425255,
+        "invoice_number": 1603462517,
+        "sales": 108,
+        "master_key": "4164425255_1603462517_10000030",
+        "insert_date": "2023-01-01",
+        "last_update_date": "2023-01-01"
+      }
+    ],
+    "columns": [
+      {
+        "column": "customer_id",
+        "type": "LONG",
+        "description": "Unique identifier for each customer record",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 1492
+        }
+      },
+      {
+        "column": "order_date",
+        "type": "STRING",
+        "description": "Date when order occurred",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 731
+        }
+      },
+      {
+        "column": "material_number",
+        "type": "STRING",
+        "description": "Unique identifier for a product or raw material used.",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 4
+        }
+      },
+      {
+        "column": "qty_sold",
+        "type": "LONG",
+        "description": "Total quantity of items sold in the order transaction.",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 24
+        }
+      },
+      {
+        "column": "source_id",
+        "type": "STRING",
+        "description": "Unique identifier for each source record",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 2
+        }
+      },
+      {
+        "column": "order_number",
+        "type": "LONG",
+        "description": "Unique identifier for a customer order placed on the platform.",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 25000
+        }
+      },
+      {
+        "column": "invoice_number",
+        "type": "LONG",
+        "description": "Unique identifier for a customer invoice or order receipt.",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 25000
+        }
+      },
+      {
+        "column": "sales",
+        "type": "LONG",
+        "description": "Total sales amount for the order in base currency.",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 93
+        }
+      },
+      {
+        "column": "master_key",
+        "type": "STRING",
+        "description": "Unique identifier for order records across systems and data sources.",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 25000
+        }
+      },
+      {
+        "column": "insert_date",
+        "type": "STRING",
+        "description": "Date when insert occurred",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 731
+        }
+      },
+      {
+        "column": "last_update_date",
+        "type": "STRING",
+        "description": "Date when last_update occurred",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 731
+        }
+      }
+    ]
+  },
+  "demo_data.silver.patterson_manager_synthetic_1": {
+    "row_count": 136,
+    "sample_data": [
+      {
+        "territory_manager_id": 122039,
+        "territory_manager_name": "Michael Johnson",
+        "branch": "CENTRAL ATLANTIC ",
+        "region": "NORTH REGION",
+        "branch_manager": "Angela Harrison",
+        "distributor_name": "Michael Johnson"
+      },
+      {
+        "territory_manager_id": 122040,
+        "territory_manager_name": "Christopher Smith",
+        "branch": "CENTRAL ATLANTIC ",
+        "region": "NORTH REGION",
+        "branch_manager": "Angela Harrison",
+        "distributor_name": "Christopher Smith"
+      },
+      {
+        "territory_manager_id": 122047,
+        "territory_manager_name": "David Brown",
+        "branch": "CENTRAL ATLANTIC ",
+        "region": "NORTH REGION",
+        "branch_manager": "Angela Harrison",
+        "distributor_name": "David Brown"
+      },
+      {
+        "territory_manager_id": 122050,
+        "territory_manager_name": "James Miller",
+        "branch": "CENTRAL ATLANTIC ",
+        "region": "NORTH REGION",
+        "branch_manager": "Angela Harrison",
+        "distributor_name": "James Miller"
+      },
+      {
+        "territory_manager_id": 122052,
+        "territory_manager_name": "John Davis",
+        "branch": "CENTRAL ATLANTIC ",
+        "region": "NORTH REGION",
+        "branch_manager": "Angela Harrison",
+        "distributor_name": "John Davis"
+      }
+    ],
+    "columns": [
+      {
+        "column": "territory_manager_id",
+        "type": "LONG",
+        "description": "Unique identifier for each territory_manager record",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 136
+        }
+      },
+      {
+        "column": "territory_manager_name",
+        "type": "STRING",
+        "description": "Name of the sales territory manager responsible for the region.",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 136
+        }
+      },
+      {
+        "column": "branch",
+        "type": "STRING",
+        "description": "Identifier of the organizational unit or physical store location.",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 14
+        }
+      },
+      {
+        "column": "region",
+        "type": "STRING",
+        "description": "Geographic region associated with the data or entity.",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 3
+        }
+      },
+      {
+        "column": "branch_manager",
+        "type": "STRING",
+        "description": "Name of the manager responsible for a specific branch office.",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 14
+        }
+      },
+      {
+        "column": "distributor_name",
+        "type": "STRING",
+        "description": "Name of the company distributing the product or content.",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 136
+        }
+      }
+    ]
+  },
+  "demo_data.silver.phibro_rep_synthetic_1": {
+    "row_count": 8,
+    "sample_data": [
+      {
+        "phibro_rep_region": "West",
+        "territory": "WH",
+        "phibro_rep_name": "Emma Johnson"
+      },
+      {
+        "phibro_rep_region": "West",
+        "territory": "WB",
+        "phibro_rep_name": "Michael Smith"
+      },
+      {
+        "phibro_rep_region": "West",
+        "territory": "WC",
+        "phibro_rep_name": "Sophia Martinez"
+      },
+      {
+        "phibro_rep_region": "East",
+        "territory": "ED",
+        "phibro_rep_name": "William Brown"
+      },
+      {
+        "phibro_rep_region": "East",
+        "territory": "EE",
+        "phibro_rep_name": "Olivia Garcia"
+      }
+    ],
+    "columns": [
+      {
+        "column": "phibro_rep_region",
+        "type": "STRING",
+        "description": "Regional grouping used for Phibro representative sales and distribution analysis.",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 2
+        }
+      },
+      {
+        "column": "territory",
+        "type": "STRING",
+        "description": "Geographic region assigned to sales representatives for customer management purposes.",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 8
+        }
+      },
+      {
+        "column": "phibro_rep_name",
+        "type": "STRING",
+        "description": "Phibro representative name associated with synthetic product sales.",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 8
+        }
+      }
+    ]
+  }
+}

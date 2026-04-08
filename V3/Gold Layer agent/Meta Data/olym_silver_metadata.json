@@ -1,0 +1,465 @@
+{
+  "olym.silver.olympics_athletes_dataset": {
+    "row_count": 8500,
+    "sample_data": [
+      {
+        "athlete_id": "ATH-00001",
+        "athlete_name": "Svetlana Jung",
+        "gender": "Female",
+        "age": 19,
+        "date_of_birth": "2005-12-04",
+        "nationality": "AUT",
+        "country_name": "Austria",
+        "sport": "Rowing",
+        "event": "Four W",
+        "games_type": "Summer",
+        "year": 1896,
+        "host_city": "Athens",
+        "team_or_individual": "Team",
+        "medal": "No Medal",
+        "result_value": 494.699,
+        "result_unit": "seconds",
+        "total_olympics_attended": 1,
+        "total_medals_won": 8,
+        "gold_medals": 1,
+        "silver_medals": 6,
+        "bronze_medals": 1,
+        "country_total_gold": 59,
+        "country_total_medals": 196,
+        "country_first_participation": 1896,
+        "country_best_rank": 18,
+        "is_record_holder": "No",
+        "coach_name": "Wei Ping",
+        "height_cm": 175.9,
+        "weight_kg": 73.7,
+        "notes": "-"
+      },
+      {
+        "athlete_id": "ATH-00002",
+        "athlete_name": "Mary Yamamoto",
+        "gender": "Female",
+        "age": 37,
+        "date_of_birth": "1987-07-11",
+        "nationality": "MEX",
+        "country_name": "Mexico",
+        "sport": "Ski Jumping",
+        "event": "Normal Hill Team",
+        "games_type": "Winter",
+        "year": 1960,
+        "host_city": "Squaw Valley",
+        "team_or_individual": "Individual",
+        "medal": "Silver",
+        "result_value": 132.463,
+        "result_unit": "metres",
+        "total_olympics_attended": 4,
+        "total_medals_won": 6,
+        "gold_medals": 0,
+        "silver_medals": 1,
+        "bronze_medals": 5,
+        "country_total_gold": 14,
+        "country_total_medals": 72,
+        "country_first_participation": 1924,
+        "country_best_rank": 35,
+        "is_record_holder": "No",
+        "coach_name": "Yury Zakharevich",
+        "height_cm": 165.4,
+        "weight_kg": 68.3,
+        "notes": "Olympic Debut"
+      },
+      {
+        "athlete_id": "ATH-00003",
+        "athlete_name": "Oksana Volkov",
+        "gender": "Female",
+        "age": 37,
+        "date_of_birth": "1987-02-02",
+        "nationality": "BUL",
+        "country_name": "Bulgaria",
+        "sport": "Figure Skating",
+        "event": "Women's Singles",
+        "games_type": "Winter",
+        "year": 1932,
+        "host_city": "Lake Placid",
+        "team_or_individual": "Individual",
+        "medal": "No Medal",
+        "result_value": 215.67,
+        "result_unit": "points",
+        "total_olympics_attended": 4,
+        "total_medals_won": 1,
+        "gold_medals": 0,
+        "silver_medals": 0,
+        "bronze_medals": 1,
+        "country_total_gold": 54,
+        "country_total_medals": 224,
+        "country_first_participation": 1896,
+        "country_best_rank": 15,
+        "is_record_holder": "No",
+        "coach_name": "Alberto Salazar",
+        "height_cm": 164.2,
+        "weight_kg": 67.2,
+        "notes": "-"
+      }
+    ],
+    "columns": [
+      {
+        "column": "athlete_id",
+        "type": "STRING",
+        "description": "Unique identifier for each athlete record",
+        "role": "primary_key",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 8500
+        }
+      },
+      {
+        "column": "athlete_name",
+        "type": "STRING",
+        "description": "Full name of the athlete participating in Olympic events and competitions.",
+        "role": "high_cardinality_dimension",
+        "role_source": "llm",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 7478
+        }
+      },
+      {
+        "column": "gender",
+        "type": "STRING",
+        "description": "Athlete's gender classification as male, female or other recorded value.",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 2
+        }
+      },
+      {
+        "column": "age",
+        "type": "LONG",
+        "description": "Age of athlete in years at the time of participation.",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 28
+        }
+      },
+      {
+        "column": "date_of_birth",
+        "type": "DATE",
+        "description": "Date when athlete was born, used for age calculation and demographic analysis.",
+        "role": "dimension",
+        "role_source": "llm",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 5590
+        }
+      },
+      {
+        "column": "nationality",
+        "type": "STRING",
+        "description": "Country of origin or citizenship of the athlete.",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 62
+        }
+      },
+      {
+        "column": "country_name",
+        "type": "STRING",
+        "description": "Name of the country the athlete represents in the Olympics.",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 61
+        }
+      },
+      {
+        "column": "sport",
+        "type": "STRING",
+        "description": "Type of athletic competition participated in by the athlete.",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 33
+        }
+      },
+      {
+        "column": "event",
+        "type": "STRING",
+        "description": "Type of occurrence or activity at the Olympic games for an athlete.",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 253
+        }
+      },
+      {
+        "column": "games_type",
+        "type": "STRING",
+        "description": "Type of Olympic games the athlete participated in, e.g. Summer or Winter. \n\nRevised to fit within the 12-word limit: \nType of Olympic games the athlete participated in.",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 2
+        }
+      },
+      {
+        "column": "year",
+        "type": "LONG",
+        "description": "Four-digit year of Olympic games participation.",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 39
+        }
+      },
+      {
+        "column": "host_city",
+        "type": "STRING",
+        "description": "City where the Olympic Games took place for the athlete.",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 31
+        }
+      },
+      {
+        "column": "team_or_individual",
+        "type": "STRING",
+        "description": "Entity participating in the Olympics, either a team or individual athlete.",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 2
+        }
+      },
+      {
+        "column": "medal",
+        "type": "STRING",
+        "description": "Type of award received by athlete in Olympic event.",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 4
+        }
+      },
+      {
+        "column": "result_value",
+        "type": "DOUBLE",
+        "description": "Athlete's measured performance or score in a specific Olympic event.",
+        "role": "measure",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 8194
+        }
+      },
+      {
+        "column": "result_unit",
+        "type": "STRING",
+        "description": "Unit of measurement for the athlete's result or score.",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 8
+        }
+      },
+      {
+        "column": "total_olympics_attended",
+        "type": "LONG",
+        "description": "Number of Olympic games the athlete has participated in.",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 5
+        }
+      },
+      {
+        "column": "total_medals_won",
+        "type": "LONG",
+        "description": "Total count of medals won by an athlete in Olympics history.",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 10
+        }
+      },
+      {
+        "column": "gold_medals",
+        "type": "LONG",
+        "description": "Total number of gold medals won by an athlete.",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 9
+        }
+      },
+      {
+        "column": "silver_medals",
+        "type": "LONG",
+        "description": "Number of silver medals won by an athlete in Olympics.",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 9
+        }
+      },
+      {
+        "column": "bronze_medals",
+        "type": "LONG",
+        "description": "Total number of bronze medals won by an athlete",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 9
+        }
+      },
+      {
+        "column": "country_total_gold",
+        "type": "LONG",
+        "description": "Total number of gold medals won by country in Olympics.",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 50
+        }
+      },
+      {
+        "column": "country_total_medals",
+        "type": "LONG",
+        "description": "Total number of medals won by country in Olympics.",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 58
+        }
+      },
+      {
+        "column": "country_first_participation",
+        "type": "LONG",
+        "description": "Year of country's first Olympic participation",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 16
+        }
+      },
+      {
+        "column": "country_best_rank",
+        "type": "LONG",
+        "description": "Highest ranking achieved by country in Olympic competitions.",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 32
+        }
+      },
+      {
+        "column": "is_record_holder",
+        "type": "STRING",
+        "description": "Indicates whether record_holder",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 3
+        }
+      },
+      {
+        "column": "coach_name",
+        "type": "STRING",
+        "description": "Name of the athlete's coach or trainer associated with their performance.",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 28
+        }
+      },
+      {
+        "column": "height_cm",
+        "type": "DOUBLE",
+        "description": "Athlete's height measured in centimeters at time of Olympic participation.",
+        "role": "measure",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 604
+        }
+      },
+      {
+        "column": "weight_kg",
+        "type": "DOUBLE",
+        "description": "Athlete's weight measured in kilograms at the time of the Olympics.",
+        "role": "measure",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 866
+        }
+      },
+      {
+        "column": "notes",
+        "type": "STRING",
+        "description": "Additional comments or remarks about the athlete's profile or performance.",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 17
+        }
+      }
+    ]
+  }
+}

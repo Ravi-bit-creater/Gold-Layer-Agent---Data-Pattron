@@ -1,0 +1,51 @@
+athlete_id,name,nationality,date_of_birth,primary_sport_role
+ATH001,Virat Kohli,Indian,1988-11-05,Batsman
+ATH002,Ben Stokes,British,1991-06-04,All-rounder
+ATH003,Rashid Khan,Afghan,1998-09-20,Bowler
+ATH004,Pat Cummins,Australian,1993-05-08,Bowler
+ATH005,Quinton de Kock,South African,1992-12-17,Wicket-keeper
+ATH006,Kane Williamson,New Zealander,1990-08-08,Batsman
+ATH007,Babar Azam,Pakistani,1994-10-15,Batsman
+ATH008,Glenn Maxwell,Australian,1988-10-14,All-rounder
+ATH009,Jasprit Bumrah,Indian,1993-12-06,Bowler
+ATH010,Jos Buttler,British,1990-09-08,Wicket-keeper
+ATH011,Trent Boult,New Zealander,1989-07-22,Bowler
+ATH012,David Warner,Australian,1986-10-27,Batsman
+ATH013,Hardik Pandya,Indian,1993-10-11,All-rounder
+ATH014,Kagiso Rabada,South African,1995-05-25,Bowler
+ATH015,Shakib Al Hasan,Bangladeshi,1987-03-24,All-rounder
+ATH016,Liam Livingstone,British,1993-08-04,All-rounder
+ATH017,Wanindu Hasaranga,Sri Lankan,1997-07-29,Bowler
+ATH018,Andre Russell,West Indian,1988-04-29,All-rounder
+ATH019,Sam Curran,British,1998-06-03,All-rounder
+ATH020,Mohammad Rizwan,Pakistani,1992-06-01,Wicket-keeper
+ATH021,Suryakumar Yadav,Indian,1990-09-14,Batsman
+ATH022,Mitchell Starc,Australian,1990-01-30,Bowler
+ATH023,Nicholas Pooran,West Indian,1995-10-02,Wicket-keeper
+ATH024,Rishabh Pant,Indian,1997-10-04,Wicket-keeper
+ATH025,Anrich Nortje,South African,1993-11-16,Bowler
+ATH026,Daryl Mitchell,New Zealander,1991-05-20,All-rounder
+ATH027,Mujeeb Ur Rahman,Afghan,2001-03-28,Bowler
+ATH028,Cameron Green,Australian,1999-06-03,All-rounder
+ATH029,Shubman Gill,Indian,1999-09-08,Batsman
+ATH030,Mark Wood,British,1990-01-11,Bowler
+ATH031,Lungi Ngidi,South African,1996-03-29,Bowler
+ATH032,Tim Southee,New Zealander,1988-12-11,Bowler
+ATH033,Travis Head,Australian,1993-12-29,Batsman
+ATH034,Ravindra Jadeja,Indian,1988-12-06,All-rounder
+ATH035,Harry Brook,British,1999-02-22,Batsman
+ATH036,Jofra Archer,British,1995-04-01,Bowler
+ATH037,Marco Jansen,South African,2000-05-01,All-rounder
+ATH038,Maheesh Theekshana,Sri Lankan,2000-08-01,Bowler
+ATH039,Sandeep Sharma,Indian,1993-05-18,Bowler
+ATH040,Shimron Hetmyer,West Indian,1996-12-26,Batsman
+ATH041,Aiden Markram,South African,1994-10-04,Batsman
+ATH042,Rinku Singh,Indian,1997-10-12,Batsman
+ATH043,Josh Hazlewood,Australian,1991-01-08,Bowler
+ATH044,Devon Conway,New Zealander,1991-07-08,Wicket-keeper
+ATH045,Mohammed Shami,Indian,1990-09-03,Bowler
+ATH046,Heinrich Klaasen,South African,1991-07-30,Wicket-keeper
+ATH047,Adam Zampa,Australian,1992-03-31,Bowler
+ATH048,Deepak Chahar,Indian,1992-08-07,Bowler
+ATH049,Matheesha Pathirana,Sri Lankan,2002-12-18,Bowler
+ATH050,Yashasvi Jaiswal,Indian,2001-12-28,Batsman

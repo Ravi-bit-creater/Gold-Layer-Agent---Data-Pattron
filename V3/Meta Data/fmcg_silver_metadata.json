@@ -1,0 +1,431 @@
+{
+  "fmcg.silver.customers": {
+    "row_count": 35,
+    "sample_data": [
+      {
+        "customer_id": "789622",
+        "customer_name": "Eliteathlete Nutrition-New Delhi",
+        "city": "New Delhi",
+        "read_timestamp": "2026-03-20 09:14:41.615142+00:00",
+        "file_name": "customers.csv",
+        "file_size": 1404,
+        "market": "India",
+        "platform": "Sports Bar",
+        "channel": "Acquisition",
+        "customer": "Eliteathlete Nutrition-New Delhi-New Delhi"
+      },
+      {
+        "customer_id": "789321",
+        "customer_name": "Powersnack Hub-Hyderabad",
+        "city": "Hyderabad",
+        "read_timestamp": "2026-03-20 09:14:41.615142+00:00",
+        "file_name": "customers.csv",
+        "file_size": 1404,
+        "market": "India",
+        "platform": "Sports Bar",
+        "channel": "Acquisition",
+        "customer": "Powersnack Hub-Hyderabad-Hyderabad"
+      },
+      {
+        "customer_id": "789601",
+        "customer_name": "Recovery Lane-Bengaluru",
+        "city": "Bengaluru",
+        "read_timestamp": "2026-03-20 09:14:41.615142+00:00",
+        "file_name": "customers.csv",
+        "file_size": 1404,
+        "market": "India",
+        "platform": "Sports Bar",
+        "channel": "Acquisition",
+        "customer": "Recovery Lane-Bengaluru-Bengaluru"
+      }
+    ],
+    "columns": [
+      {
+        "column": "customer_id",
+        "type": "STRING",
+        "description": "Unique identifier for each customer record",
+        "role": "primary_key",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 35
+        }
+      },
+      {
+        "column": "customer_name",
+        "type": "STRING",
+        "description": "Full name of the customer as per their official identification.",
+        "role": "high_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 35
+        }
+      },
+      {
+        "column": "city",
+        "type": "STRING",
+        "description": "Customer's geographical city of residence or business operation location.",
+        "role": "low_cardinality_dimension",
+        "role_source": "llm",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 3
+        }
+      },
+      {
+        "column": "read_timestamp",
+        "type": "TIMESTAMP",
+        "description": "Timestamp when customer data was last read from source system.",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 1
+        }
+      },
+      {
+        "column": "file_name",
+        "type": "STRING",
+        "description": "Name of the file associated with customer data or records.",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 1
+        }
+      },
+      {
+        "column": "file_size",
+        "type": "LONG",
+        "description": "Size of customer file in bytes.",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 1
+        }
+      },
+      {
+        "column": "market",
+        "type": "STRING",
+        "description": "Geographic market where customer operates or is located.",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 1
+        }
+      },
+      {
+        "column": "platform",
+        "type": "STRING",
+        "description": "Source or system where customer information is stored or managed.",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 1
+        }
+      },
+      {
+        "column": "channel",
+        "type": "STRING",
+        "description": "Marketing channel that acquired the customer, such as social media or referral.",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 1
+        }
+      },
+      {
+        "column": "customer",
+        "type": "STRING",
+        "description": "Unique identifier or name of the customer entity.",
+        "role": "high_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 35
+        }
+      }
+    ]
+  },
+  "fmcg.silver.gross_price": {
+    "row_count": 90,
+    "sample_data": [
+      {
+        "product_id": 25891101,
+        "product_code": "e91ba9d665f90254da5809bfdebe3db2be01a52f50b6fd96b57eed238392b843",
+        "month": "2025-07-01",
+        "gross_price": 84.0,
+        "read_timestamp": "2026-03-20 12:42:55.450773+00:00",
+        "file_name": "gross_price.csv",
+        "file_size": 2741
+      },
+      {
+        "product_id": 25891101,
+        "product_code": "e91ba9d665f90254da5809bfdebe3db2be01a52f50b6fd96b57eed238392b843",
+        "month": "2025-08-01",
+        "gross_price": 0.0,
+        "read_timestamp": "2026-03-20 12:42:55.450773+00:00",
+        "file_name": "gross_price.csv",
+        "file_size": 2741
+      },
+      {
+        "product_id": 25891101,
+        "product_code": "e91ba9d665f90254da5809bfdebe3db2be01a52f50b6fd96b57eed238392b843",
+        "month": "2025-09-01",
+        "gross_price": 84.0,
+        "read_timestamp": "2026-03-20 12:42:55.450773+00:00",
+        "file_name": "gross_price.csv",
+        "file_size": 2741
+      }
+    ],
+    "columns": [
+      {
+        "column": "product_id",
+        "type": "INT",
+        "description": "Unique identifier for each product record",
+        "role": "measure",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 17
+        }
+      },
+      {
+        "column": "product_code",
+        "type": "STRING",
+        "description": "Unique identifier for a product in the catalog pricing system.",
+        "role": "low_cardinality_dimension",
+        "role_source": "llm",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 17
+        }
+      },
+      {
+        "column": "month",
+        "type": "DATE",
+        "description": "Calendar month for which gross price is calculated and recorded.",
+        "role": "low_cardinality_dimension",
+        "role_source": "llm",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 6
+        }
+      },
+      {
+        "column": "gross_price",
+        "type": "DOUBLE",
+        "description": "Total price before taxes and discounts are applied to the order.",
+        "role": "measure",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 34
+        }
+      },
+      {
+        "column": "read_timestamp",
+        "type": "TIMESTAMP",
+        "description": "Date and time when gross price record was last read",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 1
+        }
+      },
+      {
+        "column": "file_name",
+        "type": "STRING",
+        "description": "Name of the file from which gross price data was loaded.",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 1
+        }
+      },
+      {
+        "column": "file_size",
+        "type": "LONG",
+        "description": "Size of the file in bytes associated with the price record.",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 1
+        }
+      }
+    ]
+  },
+  "fmcg.silver.products": {
+    "row_count": 18,
+    "sample_data": [
+      {
+        "product_code": "062f5574bbdf4386b2c7c6075483b417b4a00b172fcba919dbba7dae1b774379",
+        "division": "Healthy Snacks",
+        "category": "Healthy Snacks",
+        "product": "SportsBar Oats Cookie Bites ChocoChip (180g)",
+        "variant": "180g",
+        "product_id": "25891503",
+        "read_timestamp": "2026-03-20 10:55:35.075758+00:00",
+        "file_name": "products.csv",
+        "file_size": 1388
+      },
+      {
+        "product_code": "e92c739a8d78cd6cbe954648c2f9dd75ed61fcfd99b03e10dca65c3082d0728e",
+        "division": "Nutrition Bars",
+        "category": "Energy Bars",
+        "product": "SportsBar Energy Bar Choco Fudge (40g)",
+        "variant": "40g",
+        "product_id": "25891102",
+        "read_timestamp": "2026-03-20 10:55:35.075758+00:00",
+        "file_name": "products.csv",
+        "file_size": 1388
+      },
+      {
+        "product_code": "d9ebd1ca64d23951a6310af93b1c5ac27d831ac842e89aea59a9e8b38621faa5",
+        "division": "Breakfast Foods",
+        "category": "Granola & Cereals",
+        "product": "SportsBar Granola Crunch Honey Almond (300g)",
+        "variant": "300g",
+        "product_id": "25891302",
+        "read_timestamp": "2026-03-20 10:55:35.075758+00:00",
+        "file_name": "products.csv",
+        "file_size": 1388
+      }
+    ],
+    "columns": [
+      {
+        "column": "product_code",
+        "type": "STRING",
+        "description": "Unique identifier for a specific product offering within the company.",
+        "role": "high_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 18
+        }
+      },
+      {
+        "column": "division",
+        "type": "STRING",
+        "description": "Business unit or department responsible for product development and management.",
+        "role": "low_cardinality_dimension",
+        "role_source": "llm",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 6
+        }
+      },
+      {
+        "column": "category",
+        "type": "STRING",
+        "description": "Product classification based on type or functional characteristics.",
+        "role": "low_cardinality_dimension",
+        "role_source": "llm",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 6
+        }
+      },
+      {
+        "column": "product",
+        "type": "STRING",
+        "description": "Unique identifier or name of the product or service offered.",
+        "role": "high_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 18
+        }
+      },
+      {
+        "column": "variant",
+        "type": "STRING",
+        "description": "Product variation identifier, such as size, color, or style.",
+        "role": "low_cardinality_dimension",
+        "role_source": "llm",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 17
+        }
+      },
+      {
+        "column": "product_id",
+        "type": "STRING",
+        "description": "Unique identifier for each product record",
+        "role": "primary_key",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 18
+        }
+      },
+      {
+        "column": "read_timestamp",
+        "type": "TIMESTAMP",
+        "description": "Timestamp when product data was last retrieved from source system.",
+        "role": "low_cardinality_dimension",
+        "role_source": "llm",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 1
+        }
+      },
+      {
+        "column": "file_name",
+        "type": "STRING",
+        "description": "Name of the product file from which data was extracted",
+        "role": "low_cardinality_dimension",
+        "role_source": "llm",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 1
+        }
+      },
+      {
+        "column": "file_size",
+        "type": "LONG",
+        "description": "Size of product file in bytes.",
+        "role": "low_cardinality_dimension",
+        "role_source": "llm",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 1
+        }
+      }
+    ]
+  }
+}

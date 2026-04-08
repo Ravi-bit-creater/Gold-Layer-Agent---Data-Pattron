@@ -1,0 +1,390 @@
+{
+  "test.silver.sales_staging_dataset_1000_rows": {
+    "row_count": 1000,
+    "sample_data": [
+      {
+        "order_id": 1001,
+        "order_date": "2025-01-20",
+        "ship_date": "2025-01-21",
+        "customer_id": "C001",
+        "customer_name": "Customer_1",
+        "customer_email": "customer1@mail.com",
+        "phone_number": 9996704356,
+        "city": "Mumbai",
+        "state": "TN",
+        "country": "India",
+        "postal_code": 615625,
+        "product_id": "P175",
+        "product_name": "Camera",
+        "category": "Electronics",
+        "sub_category": "Phones",
+        "quantity": 5,
+        "unit_price": 43997,
+        "discount": 0,
+        "tax": 18,
+        "total_amount": 259582.3,
+        "payment_method": "Card",
+        "order_status": "Delivered",
+        "warehouse_id": "W3",
+        "sales_rep": "Arjun",
+        "created_at": "2025-01-20 00:00:00+00:00"
+      },
+      {
+        "order_id": 1002,
+        "order_date": "2025-02-14",
+        "ship_date": "2025-02-19",
+        "customer_id": "C002",
+        "customer_name": "Customer_2",
+        "customer_email": "customer2@mail.com",
+        "phone_number": 9273426125,
+        "city": "Kochi",
+        "state": "TN",
+        "country": "India",
+        "postal_code": 632696,
+        "product_id": "P163",
+        "product_name": "Keyboard",
+        "category": "Electronics",
+        "sub_category": "Phones",
+        "quantity": 5,
+        "unit_price": 58896,
+        "discount": 0,
+        "tax": 18,
+        "total_amount": 347486.4,
+        "payment_method": "UPI",
+        "order_status": "Cancelled",
+        "warehouse_id": "W1",
+        "sales_rep": "Arjun",
+        "created_at": "2025-02-14 00:00:00+00:00"
+      },
+      {
+        "order_id": 1003,
+        "order_date": "2025-05-06",
+        "ship_date": "2025-05-08",
+        "customer_id": "C003",
+        "customer_name": "Customer_3",
+        "customer_email": "customer3@mail.com",
+        "phone_number": 9581471356,
+        "city": "Coimbatore",
+        "state": "TN",
+        "country": "India",
+        "postal_code": 633960,
+        "product_id": "P104",
+        "product_name": "Keyboard",
+        "category": "Electronics",
+        "sub_category": "Phones",
+        "quantity": 3,
+        "unit_price": 49219,
+        "discount": 0,
+        "tax": 18,
+        "total_amount": 174235.26,
+        "payment_method": "UPI",
+        "order_status": "Delivered",
+        "warehouse_id": "W3",
+        "sales_rep": "Kiran",
+        "created_at": "2025-05-06 00:00:00+00:00"
+      }
+    ],
+    "columns": [
+      {
+        "column": "order_id",
+        "type": "LONG",
+        "description": "Unique identifier for each order record",
+        "role": "primary_key",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 1000
+        }
+      },
+      {
+        "column": "order_date",
+        "type": "DATE",
+        "description": "Date when order occurred",
+        "role": "dimension",
+        "role_source": "llm",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 180
+        }
+      },
+      {
+        "column": "ship_date",
+        "type": "DATE",
+        "description": "Date when ship occurred",
+        "role": "dimension",
+        "role_source": "llm",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 181
+        }
+      },
+      {
+        "column": "customer_id",
+        "type": "STRING",
+        "description": "Unique identifier for each customer record",
+        "role": "primary_key",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 1000
+        }
+      },
+      {
+        "column": "customer_name",
+        "type": "STRING",
+        "description": "Full name of the customer who made the purchase.",
+        "role": "high_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 1000
+        }
+      },
+      {
+        "column": "customer_email",
+        "type": "STRING",
+        "description": "Customer's email address used for communication and order processing purposes.",
+        "role": "high_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 1000
+        }
+      },
+      {
+        "column": "phone_number",
+        "type": "LONG",
+        "description": "Customer contact phone number in numeric format without formatting or extensions.",
+        "role": "high_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 1000
+        }
+      },
+      {
+        "column": "city",
+        "type": "STRING",
+        "description": "Customer's city of residence or where the sale took place.",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 8
+        }
+      },
+      {
+        "column": "state",
+        "type": "STRING",
+        "description": "Geographic region where sales transaction occurred within a country.",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 6
+        }
+      },
+      {
+        "column": "country",
+        "type": "STRING",
+        "description": "Geographic location of customer or sales territory.",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 1
+        }
+      },
+      {
+        "column": "postal_code",
+        "type": "LONG",
+        "description": "Numeric code identifying geographic area for mail delivery purposes.",
+        "role": "high_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 995
+        }
+      },
+      {
+        "column": "product_id",
+        "type": "STRING",
+        "description": "Unique identifier for each product record",
+        "role": "dimension",
+        "role_source": "llm",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 101
+        }
+      },
+      {
+        "column": "product_name",
+        "type": "STRING",
+        "description": "Human-readable name of the product being sold or marketed.",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 8
+        }
+      },
+      {
+        "column": "category",
+        "type": "STRING",
+        "description": "Type or classification of sales transaction for analysis purposes.",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 1
+        }
+      },
+      {
+        "column": "sub_category",
+        "type": "STRING",
+        "description": "Product sub classification for sales data grouping and analysis purposes",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 4
+        }
+      },
+      {
+        "column": "quantity",
+        "type": "LONG",
+        "description": "Total amount of items sold in a single transaction.",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 5
+        }
+      },
+      {
+        "column": "unit_price",
+        "type": "LONG",
+        "description": "Price of a single unit of the product being sold.",
+        "role": "high_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 990
+        }
+      },
+      {
+        "column": "discount",
+        "type": "LONG",
+        "description": "Amount deducted from original sale price for promotional purposes only.",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 3
+        }
+      },
+      {
+        "column": "tax",
+        "type": "LONG",
+        "description": "Total tax amount associated with the sales transaction.",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 1
+        }
+      },
+      {
+        "column": "total_amount",
+        "type": "DOUBLE",
+        "description": "Monetary value for total",
+        "role": "measure",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 999
+        }
+      },
+      {
+        "column": "payment_method",
+        "type": "STRING",
+        "description": "Method used by customer to complete the transaction.",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 4
+        }
+      },
+      {
+        "column": "order_status",
+        "type": "STRING",
+        "description": "Current state of the order, such as pending, shipped, or cancelled.",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 4
+        }
+      },
+      {
+        "column": "warehouse_id",
+        "type": "STRING",
+        "description": "Unique identifier for each warehouse record",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 3
+        }
+      },
+      {
+        "column": "sales_rep",
+        "type": "STRING",
+        "description": "Identifier of sales representative responsible for the sale.",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 6
+        }
+      },
+      {
+        "column": "created_at",
+        "type": "TIMESTAMP",
+        "description": "Timestamp when sales record was initially created or captured.",
+        "role": "dimension",
+        "role_source": "llm",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 180
+        }
+      }
+    ]
+  }
+}

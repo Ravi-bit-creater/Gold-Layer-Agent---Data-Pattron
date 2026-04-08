@@ -1,0 +1,184 @@
+{
+  "fact_table": {
+    "name": "fact_olympics_athlete_performance",
+    "columns": [
+      {
+        "column": "athlete_performance_id",
+        "type": "STRING",
+        "role": "primary_key"
+      },
+      {
+        "column": "athlete_id",
+        "type": "STRING",
+        "role": "foreign_key"
+      },
+      {
+        "column": "event_id",
+        "type": "STRING",
+        "role": "foreign_key"
+      },
+      {
+        "column": "games_id",
+        "type": "STRING",
+        "role": "foreign_key"
+      },
+      {
+        "column": "result_value",
+        "type": "DOUBLE",
+        "role": "measure"
+      },
+      {
+        "column": "height_cm",
+        "type": "DOUBLE",
+        "role": "measure"
+      },
+      {
+        "column": "weight_kg",
+        "type": "DOUBLE",
+        "role": "measure"
+      }
+    ]
+  },
+  "dimensions": [
+    {
+      "name": "dim_athlete",
+      "columns": [
+        {
+          "column": "athlete_id",
+          "type": "STRING",
+          "role": "primary_key"
+        },
+        {
+          "column": "athlete_name",
+          "type": "STRING",
+          "role": "descriptive"
+        },
+        {
+          "column": "gender",
+          "type": "STRING",
+          "role": "descriptive"
+        },
+        {
+          "column": "date_of_birth",
+          "type": "DATE",
+          "role": "descriptive"
+        },
+        {
+          "column": "nationality",
+          "type": "STRING",
+          "role": "descriptive"
+        },
+        {
+          "column": "coach_name",
+          "type": "STRING",
+          "role": "descriptive"
+        }
+      ]
+    },
+    {
+      "name": "dim_event",
+      "columns": [
+        {
+          "column": "event_id",
+          "type": "STRING",
+          "role": "primary_key"
+        },
+        {
+          "column": "event",
+          "type": "STRING",
+          "role": "descriptive"
+        },
+        {
+          "column": "sport",
+          "type": "STRING",
+          "role": "descriptive"
+        },
+        {
+          "column": "team_or_individual",
+          "type": "STRING",
+          "role": "descriptive"
+        }
+      ]
+    },
+    {
+      "name": "dim_olympic_games",
+      "columns": [
+        {
+          "column": "games_id",
+          "type": "STRING",
+          "role": "primary_key"
+        },
+        {
+          "column": "year",
+          "type": "LONG",
+          "role": "descriptive"
+        },
+        {
+          "column": "games_type",
+          "type": "STRING",
+          "role": "descriptive"
+        },
+        {
+          "column": "host_city",
+          "type": "STRING",
+          "role": "descriptive"
+        }
+      ]
+    },
+    {
+      "name": "dim_country",
+      "columns": [
+        {
+          "column": "country_id",
+          "type": "STRING",
+          "role": "primary_key"
+        },
+        {
+          "column": "country_name",
+          "type": "STRING",
+          "role": "descriptive"
+        },
+        {
+          "column": "country_first_participation",
+          "type": "LONG",
+          "role": "descriptive"
+        },
+        {
+          "column": "country_best_rank",
+          "type": "LONG",
+          "role": "descriptive"
+        },
+        {
+          "column": "country_total_gold",
+          "type": "LONG",
+          "role": "descriptive"
+        },
+        {
+          "column": "country_total_medals",
+          "type": "LONG",
+          "role": "descriptive"
+        }
+      ]
+    },
+    {
+      "name": "dim_date",
+      "columns": [
+        {
+          "column": "date",
+          "type": "DATE",
+          "role": "primary_key"
+        },
+        {
+          "column": "year",
+          "type": "LONG",
+          "role": "descriptive"
+        },
+        {
+          "column": "month",
+          "type": "LONG",
+          "role": "descriptive"
+        }
+      ]
+    }
+  ]
+}

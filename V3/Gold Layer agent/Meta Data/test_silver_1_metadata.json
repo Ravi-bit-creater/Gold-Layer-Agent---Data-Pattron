@@ -1,0 +1,412 @@
+{
+  "test.silver_1.silver_customer": {
+    "row_count": 500,
+    "sample_data": [
+      {
+        "customer_id": 1,
+        "name": "Customer_1",
+        "email": "user1@example.com",
+        "phone": 9876917123,
+        "created_date": "2023-11-03"
+      },
+      {
+        "customer_id": 2,
+        "name": "Customer_2",
+        "email": "user2@example.com",
+        "phone": 9342250209,
+        "created_date": "2024-10-28"
+      },
+      {
+        "customer_id": 3,
+        "name": "Customer_3",
+        "email": "user3@example.com",
+        "phone": 9949942763,
+        "created_date": "2023-09-25"
+      }
+    ],
+    "columns": [
+      {
+        "column": "customer_id",
+        "type": "LONG",
+        "description": "Unique identifier for each customer record",
+        "role": "primary_key",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 500
+        }
+      },
+      {
+        "column": "name",
+        "type": "STRING",
+        "description": "Full name of the customer as recorded in the system.",
+        "role": "high_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 500
+        }
+      },
+      {
+        "column": "email",
+        "type": "STRING",
+        "description": "Customer's primary email address for communication and identification purposes.",
+        "role": "high_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 500
+        }
+      },
+      {
+        "column": "phone",
+        "type": "LONG",
+        "description": "Customer's primary phone number, numeric format, no special characters.",
+        "role": "high_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 500
+        }
+      },
+      {
+        "column": "created_date",
+        "type": "DATE",
+        "description": "Date when created occurred",
+        "role": "dimension",
+        "role_source": "llm",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 402
+        }
+      }
+    ]
+  },
+  "test.silver_1.silver_orders": {
+    "row_count": 500,
+    "sample_data": [
+      {
+        "order_id": 1,
+        "customer_id": 273,
+        "order_date": "2023-02-09",
+        "total_amount": 1478.06
+      },
+      {
+        "order_id": 2,
+        "customer_id": 196,
+        "order_date": "2023-03-18",
+        "total_amount": 418.81
+      },
+      {
+        "order_id": 3,
+        "customer_id": 323,
+        "order_date": "2024-09-26",
+        "total_amount": 1294.93
+      }
+    ],
+    "columns": [
+      {
+        "column": "order_id",
+        "type": "LONG",
+        "description": "Unique identifier for each order record",
+        "role": "primary_key",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 500
+        }
+      },
+      {
+        "column": "customer_id",
+        "type": "LONG",
+        "description": "Unique identifier for each customer record",
+        "role": "foreign_key",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 312
+        }
+      },
+      {
+        "column": "order_date",
+        "type": "DATE",
+        "description": "Date when order occurred",
+        "role": "dimension",
+        "role_source": "llm",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 409
+        }
+      },
+      {
+        "column": "total_amount",
+        "type": "DOUBLE",
+        "description": "Monetary value for total",
+        "role": "measure",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 500
+        }
+      }
+    ]
+  },
+  "test.silver_1.silver_payments": {
+    "row_count": 500,
+    "sample_data": [
+      {
+        "payment_id": 1,
+        "order_id": 465,
+        "payment_method": "Card",
+        "payment_status": "Pending",
+        "amount": 1028.17
+      },
+      {
+        "payment_id": 2,
+        "order_id": 416,
+        "payment_method": "Card",
+        "payment_status": "Success",
+        "amount": 1153.07
+      },
+      {
+        "payment_id": 3,
+        "order_id": 472,
+        "payment_method": "NetBanking",
+        "payment_status": "Pending",
+        "amount": 1833.5
+      }
+    ],
+    "columns": [
+      {
+        "column": "payment_id",
+        "type": "LONG",
+        "description": "Unique identifier for each payment record",
+        "role": "primary_key",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 500
+        }
+      },
+      {
+        "column": "order_id",
+        "type": "LONG",
+        "description": "Unique identifier for each order record",
+        "role": "foreign_key",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 324
+        }
+      },
+      {
+        "column": "payment_method",
+        "type": "STRING",
+        "description": "Method used to make the payment, such as credit card or bank transfer.",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 4
+        }
+      },
+      {
+        "column": "payment_status",
+        "type": "STRING",
+        "description": "Current state of payment processing, such as success or failure.",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 3
+        }
+      },
+      {
+        "column": "amount",
+        "type": "DOUBLE",
+        "description": "Total payment amount including taxes and fees in transaction currency.",
+        "role": "measure",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 500
+        }
+      }
+    ]
+  },
+  "test.silver_1.silver_products": {
+    "row_count": 500,
+    "sample_data": [
+      {
+        "product_id": 1,
+        "product_name": "Product_1",
+        "category": "Clothing",
+        "price": 556.42
+      },
+      {
+        "product_id": 2,
+        "product_name": "Product_2",
+        "category": "Clothing",
+        "price": 407.83
+      },
+      {
+        "product_id": 3,
+        "product_name": "Product_3",
+        "category": "Sports",
+        "price": 651.53
+      }
+    ],
+    "columns": [
+      {
+        "column": "product_id",
+        "type": "LONG",
+        "description": "Unique identifier for each product record",
+        "role": "primary_key",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 500
+        }
+      },
+      {
+        "column": "product_name",
+        "type": "STRING",
+        "description": "Human-readable name of the product for business identification purposes.",
+        "role": "high_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 500
+        }
+      },
+      {
+        "column": "category",
+        "type": "STRING",
+        "description": "Product classification based on type or functional grouping.",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 4
+        }
+      },
+      {
+        "column": "price",
+        "type": "DOUBLE",
+        "description": "Selling price of the product in monetary units.",
+        "role": "measure",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 495
+        }
+      }
+    ]
+  },
+  "test.silver_1.silver_shipments": {
+    "row_count": 500,
+    "sample_data": [
+      {
+        "shipment_id": 1,
+        "order_id": 220,
+        "shipment_date": "2024-02-16",
+        "delivery_status": "Delivered",
+        "carrier": "DHL"
+      },
+      {
+        "shipment_id": 2,
+        "order_id": 354,
+        "shipment_date": "2022-08-10",
+        "delivery_status": "Delivered",
+        "carrier": "FedEx"
+      },
+      {
+        "shipment_id": 3,
+        "order_id": 205,
+        "shipment_date": "2022-10-15",
+        "delivery_status": "In Transit",
+        "carrier": "BlueDart"
+      }
+    ],
+    "columns": [
+      {
+        "column": "shipment_id",
+        "type": "LONG",
+        "description": "Unique identifier for each shipment record",
+        "role": "primary_key",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 500
+        }
+      },
+      {
+        "column": "order_id",
+        "type": "LONG",
+        "description": "Unique identifier for each order record",
+        "role": "foreign_key",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 320
+        }
+      },
+      {
+        "column": "shipment_date",
+        "type": "DATE",
+        "description": "Date when shipment occurred",
+        "role": "dimension",
+        "role_source": "llm",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 389
+        }
+      },
+      {
+        "column": "delivery_status",
+        "type": "STRING",
+        "description": "Current status of shipment, such as shipped, delivered, or failed.",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 3
+        }
+      },
+      {
+        "column": "carrier",
+        "type": "STRING",
+        "description": "Transportation company responsible for shipping the order.",
+        "role": "low_cardinality_dimension",
+        "role_source": "rule",
+        "stats": {
+          "null_count": 0,
+          "null_rate": 0.0,
+          "distinct_count": 4
+        }
+      }
+    ]
+  }
+}

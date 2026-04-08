@@ -1,0 +1,16 @@
+{
+  "fact_tables": [
+    "fmcg.silver.gross_price"
+  ],
+  "dimension_tables": [
+    "fmcg.silver.products",
+    "fmcg.silver.customers"
+  ],
+  "relationships": [
+    {
+      "fact_table": "fmcg.silver.gross_price",
+      "dimension_table": "fmcg.silver.products",
+      "join_key": "product_id"
+    }
+  ]
+}

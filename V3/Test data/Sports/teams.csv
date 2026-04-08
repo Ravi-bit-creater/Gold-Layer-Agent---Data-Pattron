@@ -1,0 +1,51 @@
+team_id,team_name,home_city,stadium_name,head_coach
+TM101,Mumbai Titans,Mumbai,Wankhede Stadium,Mahela Jayawardene
+TM102,Chennai Kings,Chennai,MA Chidambaram Stadium,Stephen Fleming
+TM103,London Lions,London,Lord's,Brendon McCullum
+TM104,Sydney Sharks,Sydney,SCG,Ricky Ponting
+TM105,Kolkata Knights,Kolkata,Eden Gardens,Chandrakant Pandit
+TM106,Bangalore Bulls,Bangalore,Chinnaswamy Stadium,Andy Flower
+TM107,Delhi Dynamos,Delhi,Arun Jaitley Stadium,Sourav Ganguly
+TM108,Perth Scorchers,Perth,Optus Stadium,Adam Voges
+TM109,Dubai Desert,Dubai,Dubai Intl Stadium,Tom Moody
+TM110,Cape Town Blue,Cape Town,Newlands,Simon Katich
+TM111,Gujarat Gladiators,Ahmedabad,Narendra Modi Stadium,Ashish Nehra
+TM112,Rajasthan Royals,Jaipur,Sawai Mansingh Stadium,Kumar Sangakkara
+TM113,Lucknow Super Giants,Lucknow,Ekana Stadium,Justin Langer
+TM114,Sunrisers Hyderabad,Hyderabad,Rajiv Gandhi Stadium,Daniel Vettori
+TM115,Melbourne Stars,Melbourne,MCG,David Hussey
+TM116,Adelaide Strikers,Adelaide,Adelaide Oval,Jason Gillespie
+TM117,Brisbane Heat,Brisbane,The Gabba,Wade Seccombe
+TM118,Hobart Hurricanes,Hobart,Blundstone Arena,Jeff Vaughan
+TM119,Birmingham Phoenix,Birmingham,Edgbaston,Daniel Vettori
+TM120,Manchester Originals,Manchester,Old Trafford,Simon Katich
+TM121,Northern Superchargers,Leeds,Headingley,James Foster
+TM122,Southern Brave,Southampton,Ageas Bowl,Stephen Fleming
+TM123,Trent Rockets,Nottingham,Trent Bridge,Andy Flower
+TM124,Welsh Fire,Cardiff,Sophia Gardens,Mike Hussey
+TM125,Oval Invincibles,London,The Kia Oval,Tom Moody
+TM126,Lahore Qalandars,Lahore,Gaddafi Stadium,Aaqib Javed
+TM127,Karachi Kings,Karachi,National Stadium,Phil Simmons
+TM128,Islamabad United,Islamabad,Pindi Stadium,Mike Hesson
+TM129,Peshawar Zalmi,Peshawar,Arbab Niaz Stadium,Daren Sammy
+TM130,Multan Sultans,Multan,Multan Stadium,Abdul Rehman
+TM131,Quetta Gladiators,Quetta,Bugti Stadium,Shane Watson
+TM132,Paarl Royals,Paarl,Boland Park,Shane Bond
+TM133,Joburg Super Kings,Johannesburg,Wanderers,Stephen Fleming
+TM134,Durban Super Giants,Durban,Kingsmead,Lance Klusener
+TM135,Sunrisers Eastern Cape,Gqeberha,St George Park,Adrian Birrell
+TM136,MI Cape Town,Cape Town,Newlands,Robin Peterson
+TM137,Preoria Capitals,Pretoria,Centurion,Graham Ford
+TM138,Comilla Victorians,Comilla,ZACS Stadium,Mohammad Salahuddin
+TM139,Rangpur Riders,Rangpur,Sher-e-Bangla,Sohan
+TM140,Sylhet Strikers,Sylhet,SICS,Mashrafe Mortaza
+TM141,Fortune Barishal,Barishal,SBNCS,Tamim Iqbal
+TM142,Chattogram Challengers,Chattogram,ZACS,Shuvagata Hom
+TM143,Kandy Wanindu,Kandy,Pallekele Stadium,Chris Silverwood
+TM144,Colombo Strikers,Colombo,Premadasa,Simon Helmot
+TM145,Jaffna Kings,Jaffna,Rangiri Stadium,Thilina Kandamby
+TM146,Galle Titans,Galle,Galle Stadium,Moin Khan
+TM147,Dambulla Aura,Dambulla,RDICS,Avishka Gunawardene
+TM148,Washington Freedom,Washington,Audi Field,Greg Shipperd
+TM149,MI New York,New York,Marine Park,Kieron Pollard
+TM150,Texas Super Kings,Dallas,Grand Prairie,Stephen Fleming
